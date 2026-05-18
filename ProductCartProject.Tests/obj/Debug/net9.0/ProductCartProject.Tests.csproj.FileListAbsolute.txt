@@ -1,0 +1,9 @@
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\bin\Debug\net9.0\.msCoverageExtensionSourceRootsMapping_ProductCartProject.Tests
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_ProductCartProject.Tests
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\obj\Debug\net9.0\ProductCartProject.Tests.csproj.AssemblyReference.cache
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\obj\Debug\net9.0\ProductCartProject.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\obj\Debug\net9.0\ProductCartProject.Tests.gentestingplatformentrypointinputcache.cache
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\obj\Debug\net9.0\ProductCartProject.Tests.genautoregisteredextensionsinputcache.cache
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\obj\Debug\net9.0\ProductCartProject.Tests.AssemblyInfoInputs.cache
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\obj\Debug\net9.0\ProductCartProject.Tests.AssemblyInfo.cs
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject.Tests\obj\Debug\net9.0\ProductCartProject.Tests.csproj.CoreCompileInputs.cache

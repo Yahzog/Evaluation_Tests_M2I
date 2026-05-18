@@ -1,0 +1,14 @@
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\bin\Debug\net9.0-windows\ProductCartProject.exe
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\bin\Debug\net9.0-windows\ProductCartProject.deps.json
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\bin\Debug\net9.0-windows\ProductCartProject.runtimeconfig.json
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\bin\Debug\net9.0-windows\ProductCartProject.dll
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\bin\Debug\net9.0-windows\ProductCartProject.pdb
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ProductCartProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ProductCartProject.AssemblyInfoInputs.cache
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ProductCartProject.AssemblyInfo.cs
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ProductCartProject.csproj.CoreCompileInputs.cache
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ProductCartProject.dll
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\refint\ProductCartProject.dll
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ProductCartProject.pdb
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ProductCartProject.genruntimeconfig.cache
+C:\Users\engel\RiderProjects\Evaluation_M2i_TU_TI\ProductCartProject\obj\Debug\net9.0-windows\ref\ProductCartProject.dll

@@ -1,0 +1,7 @@
+FACTURE
+-------
+Clavier - 1 x 50 €
+Souris - 2 x 25 €
+-------
+Code promo : WELCOME10
+Total : 90,00 €
